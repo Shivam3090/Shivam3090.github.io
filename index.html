@@ -774,7 +774,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
       <div class="ch-text" id="ch-text"></div>
       <figure class="ch-fig" aria-hidden="true"><div class="ch-fig-in"><div class="ch-dots" id="ch-dots"></div><div class="ch-big" id="ch-big"></div><p class="ch-lab" id="ch-lab"></p><div class="ch-cap" id="ch-cap"></div><div class="ch-bars" id="ch-bars"></div></div></figure>
     </div>
-    <p class="note disc">All six portfolio projects run on synthetic (made-up) data shaped on public Canadian sources, so I can publish the code. Dollar figures are projections from that data, not results from a real company. My work on real data is under Industry projects and Experience.</p>
+    <p class="note disc">All six portfolio projects run on synthetic data shaped on public Canadian sources, so I can publish the code. Dollar figures are projections from that data, not results from a real company. My work on real data is under Industry projects and Experience.</p>
   </div></section>
 
   <section class="blk" id="industry" data-o="industry"><div class="wrap">
@@ -783,8 +783,8 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
     <div class="real">
       <article>
         <p class="when">Jan to Mar 2026 · remote</p>
-        <h3>Health risk analytics for Nytia Labs</h3>
-        <p class="org">Data Scientist, Northeastern University capstone with Nytia Labs Inc.</p>
+        <h3>Health risk analytics for Nytia Health</h3>
+        <p class="org">Data Scientist, Northeastern University capstone with Nytia Health</p>
         <ul>
           <li>Worked with 700,000+ employee wellness records in BigQuery on Google Cloud, cleaning and shaping them with SQL and Python.</li>
           <li>Built and compared risk models in scikit-learn, PyCaret and XGBoost, then set up the prediction workflow and automatic risk alerts on Vertex AI.</li>
@@ -960,7 +960,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
   <div class="band"><div class="wrap exec">
     <div><h3>The problem</h3><p>The rules engine raised 152 alerts on 18,000 test transactions and stopped only 61.8% of fraud dollars. Every alert costs analyst time and annoys a customer, so more alerts is not the answer.</p></div>
     <div><h3>My role</h3><p>I built it end to end: synthetic data, features, the model, the cost-based alert threshold, reason codes, an API that returns a decision, tests and a Docker image.</p></div>
-    <div><h3>What I found</h3><ul><li>A better model alone isn't enough. Ranked by fraud probability, it needed 253 alerts to stop 75.5% of fraud dollars.</li><li>Ranked by expected loss (probability × amount), it stops 75.0% with 131 alerts: 48% fewer alerts for the same protection.</li><li>That's $33,046 of net value on the test set against $25,880 for the rules, after review and customer-friction costs.</li></ul></div>
+    <div><h3>What I found</h3><ul><li>A better model alone isn't enough. Ranked by fraud probability, it needed 253 alerts to stop 75.5% of fraud dollars.</li><li>Ranked by expected loss (probability × amount), it stops 75.0% with 131 alerts: 48% fewer alerts for nearly the same protection (75.0% against 75.5%).</li><li>That's $33,046 of net value on the test set against $25,880 for the rules, after review and customer-friction costs.</li></ul></div>
     <div><h3>What I'd recommend</h3><p>Rank alerts by expected loss, with the line at $42, chosen on validation data, not the test set. Decline only the riskiest band automatically, confirm the middle band with the customer, and send the rest to analysts.</p></div>
   </div></div>
 
@@ -974,7 +974,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
         <tr><td><b>Model, ranked by expected loss</b></td><td class="r"><b>131</b></td><td class="r"><b>75.0%</b></td><td class="r"><b>$33,046</b></td></tr>
       </tbody>
     </table></div>
-    <p class="note">Ranking by expected loss stops the same share of fraud dollars with 48% fewer alerts. ROC AUC 0.938 against 0.604 for the rules. The live demo below is a browser version of the same method, so its numbers differ slightly from the repository's.</p>
+    <p class="note">Ranking by expected loss stops nearly the same share of fraud dollars (75.0% against 75.5%) with 48% fewer alerts. ROC AUC 0.938 against 0.604 for the rules. The live demo below is a browser version of the same method, so its numbers differ slightly from the repository's.</p>
   </div></div>
 
   <div class="band"><div class="wrap">
@@ -1048,7 +1048,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
       <div class="chips"><span>Python</span><span>SimPy</span><span>NumPy</span><span>pandas</span><span>SciPy</span><span>pytest</span></div>
       <div class="kick"><a class="btn solid" href="https://github.com/Shivam3090/ED_Flow_Simulation">Code on GitHub</a><a class="btn" href="https://github.com/Shivam3090/ED_Flow_Simulation/blob/main/docs/decision_memo.md">Decision memo</a></div>
     </div>
-    <div class="kpis"><div class="kpi"><div class="n pos">1.63 h → 0.78 h</div><div class="l">90th-percentile wait to see a physician</div></div><div class="kpi"><div class="n pos">17.4% → 8.3%</div><div class="l">patients who left without being seen</div></div><div class="kpi"><div class="n pos">$0</div><div class="l">extra cost, vs $642,400 a year for a new hire</div></div><div class="kpi"><div class="n ">+2 min</div><div class="l">behind the new hire on the 90th-percentile wait</div></div></div>
+    <div class="kpis"><div class="kpi"><div class="n pos">1.63 h → 0.78 h</div><div class="l">90th-percentile wait to see a physician</div></div><div class="kpi"><div class="n pos">17.4% → 8.3%</div><div class="l">patients who left without being seen</div></div><div class="kpi"><div class="n pos">$0</div><div class="l">extra cost, vs a projected $642,400 a year for a new hire</div></div><div class="kpi"><div class="n ">+2 min</div><div class="l">behind the new hire on the 90th-percentile wait</div></div></div>
   </div></div>
   <div class="band depthbar"><div class="wrap dbar"><div class="seg seg2" role="group" aria-label="How much detail"><button type="button" data-depth="exec" aria-pressed="true">Executive view</button><button type="button" data-depth="tech" aria-pressed="false">Technical view</button></div><span class="small mute">Executive view: the problem, results and recommendation. Technical view adds the method, tests and interview notes.</span></div></div>
   <div class="band"><div class="wrap exec">
@@ -1125,7 +1125,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
       <div class="chips"><span>Python</span><span>NumPy</span><span>SciPy</span><span>scikit-learn</span><span>pytest</span></div>
       <div class="kick"><a class="btn solid" href="https://github.com/Shivam3090/Mineral_Prospectivity">Code on GitHub</a><a class="btn" href="https://github.com/Shivam3090/Mineral_Prospectivity/blob/main/docs/decision_memo.md">Decision memo</a></div>
     </div>
-    <div class="kpis"><div class="kpi"><div class="n pos">7 vs 2</div><div class="l">discoveries from the same 20 targets</div></div><div class="kpi"><div class="n pos">$428,571</div><div class="l">per discovery, vs $1.5M</div></div><div class="kpi"><div class="n pos">96%</div><div class="l">of undiscovered deposits in the top 5% of the map</div></div><div class="kpi"><div class="n ">3.5 km</div><div class="l">ice transport, estimated from known deposits</div></div></div>
+    <div class="kpis"><div class="kpi"><div class="n pos">7 vs 2</div><div class="l">discoveries from the same 20 targets</div></div><div class="kpi"><div class="n pos">$428,571</div><div class="l">projected cost per discovery, vs $1.5M</div></div><div class="kpi"><div class="n pos">96%</div><div class="l">of undiscovered deposits in the top 5% of the map</div></div><div class="kpi"><div class="n ">3.5 km</div><div class="l">ice transport, estimated from known deposits</div></div></div>
   </div></div>
   <div class="band depthbar"><div class="wrap dbar"><div class="seg seg2" role="group" aria-label="How much detail"><button type="button" data-depth="exec" aria-pressed="true">Executive view</button><button type="button" data-depth="tech" aria-pressed="false">Technical view</button></div><span class="small mute">Executive view: the problem, results and recommendation. Technical view adds the method, tests and interview notes.</span></div></div>
   <div class="band"><div class="wrap exec">
@@ -1277,7 +1277,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
       <div class="chips"><span>Python</span><span>DuckDB</span><span>dbt</span><span>SQL</span><span>Power BI</span><span>DAX</span></div>
       <div class="kick"><a class="btn solid" href="https://github.com/Shivam3090/Consulting_Utilization_BI">Code on GitHub</a><a class="btn" href="https://github.com/Shivam3090/Consulting_Utilization_BI/blob/main/docs/decision_memo.md">Decision memo</a></div>
     </div>
-    <div class="kpis"><div class="kpi"><div class="n pos">$3.9M</div><div class="l">a year in two margin levers, at full capture</div></div><div class="kpi"><div class="n pos">36.5% → 38.4%</div><div class="l">gross margin if half is captured</div></div><div class="kpi"><div class="n neg">$7.9M</div><div class="l">given away in discounts</div></div><div class="kpi"><div class="n ">35</div><div class="l">automated data-quality tests</div></div></div>
+    <div class="kpis"><div class="kpi"><div class="n pos">$3.9M</div><div class="l">projected a year in two margin levers, at full capture (simulated firm)</div></div><div class="kpi"><div class="n pos">36.5% → 38.4%</div><div class="l">gross margin if half is captured</div></div><div class="kpi"><div class="n neg">$7.9M</div><div class="l">given away in discounts</div></div><div class="kpi"><div class="n ">35</div><div class="l">automated data-quality tests</div></div></div>
   </div></div>
   <div class="band depthbar"><div class="wrap dbar"><div class="seg seg2" role="group" aria-label="How much detail"><button type="button" data-depth="exec" aria-pressed="true">Executive view</button><button type="button" data-depth="tech" aria-pressed="false">Technical view</button></div><span class="small mute">Executive view: the problem, results and recommendation. Technical view adds the method, tests and interview notes.</span></div></div>
   <div class="band"><div class="wrap exec">
@@ -1358,7 +1358,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
       <div class="chips"><span>Python</span><span>DuckDB</span><span>SQL</span><span>SciPy</span><span>pytest</span></div>
       <div class="kick"><a class="btn solid" href="https://github.com/Shivam3090/Telecom_Churn_AB_Test">Code on GitHub</a><a class="btn" href="https://github.com/Shivam3090/Telecom_Churn_AB_Test/blob/main/docs/decision_memo.md">Decision memo</a></div>
     </div>
-    <div class="kpis"><div class="kpi"><div class="n neg">−$1.21M</div><div class="l">per 100,000 customers if offered to everyone</div></div><div class="kpi"><div class="n pos">+$0.54M</div><div class="l">if offered only to new month-to-month customers</div></div><div class="kpi"><div class="n pos">13.4% → 10.2%</div><div class="l">90-day churn, all customers</div></div><div class="kpi"><div class="n ">9</div><div class="l">quality gates that stop bad data</div></div></div>
+    <div class="kpis"><div class="kpi"><div class="n neg">−$1.21M</div><div class="l">projected, per 100,000 customers if offered to everyone</div></div><div class="kpi"><div class="n pos">+$0.54M</div><div class="l">if offered only to new month-to-month customers</div></div><div class="kpi"><div class="n pos">13.4% → 10.2%</div><div class="l">90-day churn, all customers</div></div><div class="kpi"><div class="n ">9</div><div class="l">quality gates that stop bad data</div></div></div>
   </div></div>
   <div class="band depthbar"><div class="wrap dbar"><div class="seg seg2" role="group" aria-label="How much detail"><button type="button" data-depth="exec" aria-pressed="true">Executive view</button><button type="button" data-depth="tech" aria-pressed="false">Technical view</button></div><span class="small mute">Executive view: the problem, results and recommendation. Technical view adds the method, tests and interview notes.</span></div></div>
   <div class="band"><div class="wrap exec">
@@ -1746,19 +1746,19 @@ $$('.cfg-cv').forEach(e=>e.href=CONFIG.resume);
 {const im=$('#photo'),ph=im.parentElement;im.addEventListener('load',()=>ph.classList.add('has'));im.addEventListener('error',()=>ph.classList.remove('has'));im.src=CONFIG.photo}
 
 const WORK=[
- {id:'banking-fraud',feat:1,repo:'Card_Fraud_Cost_Model',ind:'Banking',city:'Toronto',t:'Card fraud alerts ranked by dollars at risk',n:'+28%',tone:'pos',l:'more net value than the rules engine, with fewer alerts',
+ {id:'banking-fraud',feat:1,repo:'Card_Fraud_Cost_Model',ind:'Banking',city:'Toronto',t:'Card fraud alerts ranked by dollars at risk',n:'+28%',tone:'pos',l:'more net value than the rules engine, with fewer alerts, on synthetic transactions',
   p:'Rules flagged too many good customers and still missed fraud.',r:'Rank alerts by expected loss, with the line set from the bank’s own costs.',
   cmp:['Net value on 18,000 test transactions',[['Rules engine',25880,'$25,880','q'],['Expected-loss model',33046,'$33,046','pos']]],
   disc:['Data science','ML engineering','Statistics'],tools:['Python','scikit-learn','FastAPI','Docker','pytest'],x:38.3,y:73.7,lf:''},
- {id:'consulting-margin',feat:1,repo:'Consulting_Utilization_BI',ind:'IT consulting',city:'Ottawa',t:'Utilization and margin dashboard',n:'$3.9M',tone:'pos',l:'a year of margin found in idle hours and Public Sector discounts',
+ {id:'consulting-margin',feat:1,repo:'Consulting_Utilization_BI',ind:'IT consulting',city:'Ottawa',t:'Utilization and margin dashboard',n:'$3.9M',tone:'pos',l:'projected margin a year from idle hours and Public Sector discounts, in a simulated firm',
   p:'A 36.5% margin, and no one could say where the rest went.',r:'Redeploy two under-used practices and cap Public Sector discounts at 10%.',
   cmp:['Value a year, at full capture',[['Idle hours in two practices',3.16,'$3.16M','pos'],['Public Sector discount cap',.72,'$0.72M','pos']]],
   disc:['Analytics and BI','Data engineering'],tools:['SQL','dbt','DuckDB','Power BI','Python'],x:67.5,y:51.0,lf:'l'},
- {id:'ed-flow',feat:1,repo:'ED_Flow_Simulation',ind:'Healthcare',city:'Hamilton',t:'Emergency department shift planning',n:'$642K',tone:'pos',l:'a year avoided: re-timed shifts nearly match a new physician',
+ {id:'ed-flow',feat:1,repo:'ED_Flow_Simulation',ind:'Healthcare',city:'Hamilton',t:'Emergency department shift planning',n:'$642K',tone:'pos',l:'projected hiring cost avoided a year: re-timed shifts nearly match a new physician (simulation)',
   p:'Long afternoon waits, and a request to hire a fourth physician.',r:'Pilot re-timed shifts with the same 72 hours before hiring.',
   cmp:['90th-percentile wait to see a physician',[['Current schedule',1.63,'1.63 h','q'],['Re-timed shifts, $0',.78,'0.78 h','pos']]],
   disc:['Statistics','Data science'],tools:['Python','SimPy','SciPy','pytest'],x:34.4,y:78.7,lf:'b'},
- {id:'telecom-churn',repo:'Telecom_Churn_AB_Test',ind:'Telecom',city:'Montréal',t:'Retention offer A/B test',n:'−$1.2M',tone:'neg',l:'lost per 100,000 customers if the “winning” offer went to everyone',
+ {id:'telecom-churn',repo:'Telecom_Churn_AB_Test',ind:'Telecom',city:'Montréal',t:'Retention offer A/B test',n:'−$1.2M',tone:'neg',l:'projected loss per 100,000 customers if the “winning” offer went to everyone (simulated test)',
   p:'Churn fell in the test, so the plan was to offer it to everyone.',r:'Offer it only to new month-to-month customers: +$0.54M per 100,000.',
   cmp:['Value per 100,000 customers',[['Offer to everyone',-1.21,'−$1.21M','neg'],['New month-to-month only',.54,'+$0.54M','pos']]],
   disc:['Statistics','Data engineering','Analytics and BI'],tools:['Python','SQL','DuckDB','SciPy','pytest'],x:84.4,y:50.0,lf:'b'},
